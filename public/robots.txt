@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aschomes.co.nz/sitemap.xml
